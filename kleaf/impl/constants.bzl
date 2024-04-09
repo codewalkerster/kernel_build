@@ -30,6 +30,7 @@ MODULE_OUTS_FILE_OUTPUT_GROUP = "module_outs_file"
 DEFAULT_IMAGES = [
     "Image",
     "Image.lz4",
+    "Image.zstd",
     "Image.gz",
 ]
 

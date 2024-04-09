@@ -38,6 +38,7 @@ def _gki_artifacts_impl(ctx):
 
     outs = []
     boot_lz4 = None
+    boot_zstd = None
     boot_gz = None
 
     tarball = ctx.actions.declare_file("{}/boot-img.tar.gz".format(ctx.label.name))
@@ -59,6 +60,8 @@ def _gki_artifacts_impl(ctx):
             boot_image = ctx.actions.declare_file("{}/boot-{}.img".format(ctx.label.name, compression))
             if compression == "lz4":
                 boot_lz4 = boot_image
+            elif compression == "zstd":
+                boot_zstd = boot_image
             elif compression == "gz":
                 boot_gz = boot_image
             outs.append(boot_image)

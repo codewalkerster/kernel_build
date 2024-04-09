@@ -108,6 +108,8 @@ def _default_target_configs():
         "": "67108864",
         # Assume BUILD_GKI_BOOT_IMG_LZ4_SIZE is the following
         "lz4": "53477376",
+        # Assume BUILD_GKI_BOOT_IMG_ZSTD_SIZE is the following
+        "zstd": "53477376",
         # Assume BUILD_GKI_BOOT_IMG_GZ_SIZE is the following
         "gz": "47185920",
     }
